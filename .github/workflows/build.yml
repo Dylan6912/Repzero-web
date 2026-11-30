@@ -13,8 +13,11 @@ jobs:
         with:
           flutter-version: '3.19.x'
           channel: 'stable'
-      - run: flutter pub get
-      - run: cd RepZero && flutter build web --release
+      - name: Build Web
+        run: |
+          cd RepZero
+          flutter pub get
+          flutter build web --release
       - name: Upload Artifact
         uses: actions/upload-artifact@v4
         with:
