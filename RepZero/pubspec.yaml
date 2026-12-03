@@ -19,16 +19,3 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
-```[cite: 24]
-
-<Steps>
-<Step title="Appliquer le correctif">
-1. Va dans ton dépôt GitHub sur **`RepZero`** > **`pubspec.yaml`**[cite: 13].
-2. Clique sur l'icône du crayon (**Edit**)[cite: 13].
-3. **Efface tout** et remplace par le code ci-dessus.
-4. Clique sur le bouton vert **Commit changes** en bas.
-</Step>
-<Step title="Lancer et vérifier">
-Rends-toi dans l'onglet **Actions** : le build va se relancer et passer au vert[cite: 15, 22]. Tu pourras enfin récupérer ton fichier `web-build.zip` pour le mettre sur InfinityFree !
-</Step>
-</Steps>
